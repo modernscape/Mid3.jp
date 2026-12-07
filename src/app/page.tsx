@@ -19,6 +19,7 @@ const importers = [
   () => import("./sphere_explosion/page"),
   () => import("./fragment_09/page"),
   () => import("./particle_morph3/page"),
+  () => import("./particle_morph3/page"),
   // () => import("./chocolat/page"),
 ]
 
