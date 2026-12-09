@@ -20,6 +20,7 @@ const importers = [
   () => import("./fragment_09/page"),
   () => import("./particle_morph3/page"),
   () => import("./particle_morph3/page"),
+  () => import("./flow_house/page"),
   // () => import("./chocolat/page"),
 ]
 
