@@ -21,6 +21,8 @@ const importers = [
   () => import("./particle_morph3/page"),
   () => import("./particle_morph3/page"),
   () => import("./flow_house/page"),
+  () => import("./tfc/page"),
+  () => import("./tfc/page"),
   // () => import("./chocolat/page"),
 ]
 
